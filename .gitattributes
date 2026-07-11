@@ -1,0 +1,7 @@
+* text=auto
+
+# Enforce LF line endings for shell scripts and config files
+auto/config text eol=lf
+auto/build text eol=lf
+*.chroot text eol=lf
+*.sh text eol=lf

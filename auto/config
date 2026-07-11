@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+
+lb config noauto \
+    --distribution bookworm \
+    --architectures amd64 \
+    --binary-images iso-hybrid \
+    --archive-areas "main contrib non-free non-free-firmware" \
+    --debian-installer live \
+    --iso-application "Zenith OS" \
+    --iso-publisher "Lohit Ganugula" \
+    --iso-volume "Zenith OS $(date +%Y%m%d)" \
+    --bootappend-live "boot=live components username=lohit hostname=zenithos" \
+    "${@}"

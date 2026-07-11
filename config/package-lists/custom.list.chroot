@@ -1,0 +1,37 @@
+# --- Desktop environment ---
+task-xfce-desktop
+lightdm
+lightdm-gtk-greeter
+
+# --- Core utilities ---
+sudo
+curl
+wget
+git
+vim
+neovim
+htop
+btop
+unzip
+zip
+build-essential
+gnome-terminal
+firefox-esr
+network-manager
+network-manager-gnome
+gnome-disk-utility
+gparted
+
+# --- Dev tooling (Lohit's stack) ---
+python3
+python3-pip
+python3-venv
+nodejs
+npm
+docker.io
+openjdk-17-jdk
+
+# --- Nice-to-haves ---
+neofetch
+gimp
+vlc

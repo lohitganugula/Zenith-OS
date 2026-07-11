@@ -1,0 +1,18 @@
+#!/bin/sh
+set -e
+
+# Enable display manager and docker
+systemctl enable lightdm || true
+systemctl enable docker || true
+
+# Wire custom prompt into every new user's .bashrc
+echo '[ -f ~/.bashrc_custom ] && source ~/.bashrc_custom' >> /etc/skel/.bashrc
+
+# NOTE: the 'lohit' user itself is created automatically at boot by
+# live-boot/live-config, driven by the `username=lohit` boot parameter
+# set in auto/config (--bootappend-live). Do NOT also useradd it here —
+# the two mechanisms conflict. Default live-boot password is typically
+# blank or 'live'; set/change it after first boot with `passwd`, or see
+# the live-manual section on user-setup hooks for setting it at build time.
+
+echo "Zenith OS post-install customization complete."

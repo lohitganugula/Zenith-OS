@@ -1,0 +1,9 @@
+# Zenith OS custom prompt — sourced from .bashrc
+export PS1='\[\e[38;5;39m\]\u@zenithos\[\e[0m\]:\[\e[38;5;208m\]\w\[\e[0m\]\$ '
+
+alias ll='ls -alF --color=auto'
+alias update='sudo apt update && sudo apt upgrade -y'
+
+if command -v neofetch >/dev/null 2>&1; then
+    neofetch
+fi

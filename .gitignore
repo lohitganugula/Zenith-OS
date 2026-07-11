@@ -1,0 +1,15 @@
+# live-build build artifacts
+.build/
+chroot/
+binary/
+cache/
+source/
+local/
+
+# ISO images
+*.iso
+*.iso.zsync
+
+# Logs
+*.log
+build.log

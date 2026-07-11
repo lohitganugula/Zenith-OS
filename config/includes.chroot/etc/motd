@@ -1,0 +1,8 @@
+
+Welcome to Zenith OS — a Debian-based distro crafted by lohit ganugula.
+
+Quick tips:
+  * Your dev tools (Python, Node, Docker, Java) are preinstalled.
+  * Run 'neofetch' to see system info in style.
+  * Config files live under /etc — customize away.
+
